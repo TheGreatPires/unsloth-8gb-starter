@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+unsloth_env/
+.venv/
+outputs/
+merged_model/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+.env
+.DS_Store
