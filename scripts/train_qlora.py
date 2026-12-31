@@ -37,7 +37,7 @@ def main():
 
     model, tokenizer = FastLanguageModel.from_pretrained(
         model_name=cfg["model_name"],
-        max_seq_length=cfg["max_seq_length"],
+        max_length=cfg["max_seq_length"],
         load_in_4bit=cfg["load_in_4bit"],
         dtype=None,
     )
@@ -57,11 +57,11 @@ def main():
 
     trainer = SFTTrainer(
         model=model,
-        tokenizer=tokenizer,
+        processing_class=tokenizer,
         train_dataset=dataset,
-        dataset_text_field="text",
-        max_seq_length=cfg["max_seq_length"],
         args=SFTConfig(
+            dataset_text_field="text",
+            max_seq_length=cfg["max_seq_length"],
             per_device_train_batch_size=train_cfg["per_device_train_batch_size"],
             gradient_accumulation_steps=train_cfg["gradient_accumulation_steps"],
             max_steps=train_cfg["max_steps"],
