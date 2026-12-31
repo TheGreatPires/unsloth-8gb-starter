@@ -11,3 +11,4 @@ merged_model/
 *.pth
 .env
 .DS_Store
+unsloth_compiled_cache/
