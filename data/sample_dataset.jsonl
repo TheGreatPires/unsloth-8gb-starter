@@ -1,0 +1,4 @@
+{"instruction": "Explain in one sentence what VRAM is on a GPU.", "input": "", "output": "VRAM is high-speed memory on a graphics card that stores textures, models, and active data for fast access."}
+{"instruction": "Give a short tip for avoiding out-of-memory errors on an 8GB GPU.", "input": "", "output": "Keep batch sizes small, use 4-bit quantization, and limit sequence length or context size."}
+{"instruction": "Rewrite this in a concise tone.", "input": "This script is used to check if the environment is ready.", "output": "This script verifies that the environment is ready."}
+{"instruction": "List two benefits of using a virtual environment in Python.", "input": "", "output": "It isolates project dependencies and prevents package version conflicts across projects."}
